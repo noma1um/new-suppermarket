@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supermarket — Sayt qurilmoqda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <main class="container">
+    <div class="badge">
+      <span class="pulse-dot"></span>
+      <span>SUPERMARKET ONLAYN PLATFORMASI</span>
+    </div>
+
+    <div class="icon-stage">
+      <div class="ring ring-outer"></div>
+      <div class="ring ring-inner"></div>
+      <div class="cart-box" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 12H16L22.5 39.5C23.1 42.1 25.4 44 28.1 44H46.5C49 44 51.2 42.3 51.8 39.9L56 22H18.5" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="28" cy="52" r="3.8" fill="currentColor"/>
+          <circle cx="46" cy="52" r="3.8" fill="currentColor"/>
+          <path d="M37 16V28M37 28L32.5 23.5M37 28L41.5 23.5" stroke="#FF6B00" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+
+    <h1 class="title">
+      Sayt hali oxirigacha tayyorlanmagan —
+      <span class="highlight">sayt qurilmoqda</span>
+    </h1>
+
+    <p class="subtitle">
+      Supermarket veb-sayti hozirda faol ishlab chiqilmoqda. Katalog, savatcha, to‘lov va
+      yetkazib berish tizimlari to‘liq yakunlangach, sayt shu joyda ishga tushiriladi.
+    </p>
+
+    <div class="progress-card">
+      <div class="progress-header">
+        <span class="progress-label">Tayyorlanish jarayoni</span>
+        <span class="progress-percent" id="progressPercent">68%</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <div class="status-row">
+        <span class="gear" aria-hidden="true">⚙</span>
+        <span id="statusText">Interfeys va mahsulot bo‘limlari sozlanmoqda...</span>
+      </div>
+    </div>
+
+    <div class="steps">
+      <div class="step done">
+        <span class="step-num">01</span>
+        <span class="step-name">Asosiy sahifa &amp; dizayn</span>
+      </div>
+      <div class="step active">
+        <span class="step-num">02</span>
+        <span class="step-name">Katalog &amp; savatcha</span>
+      </div>
+      <div class="step pending">
+        <span class="step-num">03</span>
+        <span class="step-name">To‘lov &amp; ishga tushirish</span>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
